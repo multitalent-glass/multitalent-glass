@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Services & Portfolio - Multi-Talent Glass & Aluminium</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER / NAV -->
+  <header class="site-header">
+    <nav class="navbar">
+      <div class="logo">
+        <a href="index.html">Multi-Talent<span>Glass</span></a>
+      </div>
+
+      <button id="burger" class="burger" aria-label="Open menu" aria-expanded="false">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="active" href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero hero-small">
+      <div class="hero-inner">
+        <h1>Our Portfolio — 30 Project Samples</h1>
+        <p class="hero-sub">Tap any image to preview. Use filters or search to find examples fast.</p>
+      </div>
+    </section>
+  </header>
+
+  <!-- MAIN -->
+  <main class="container">
+    <section class="controls">
+      <div class="filters" role="toolbar" aria-label="Filter projects">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="doors">Doors</button>
+        <button class="filter-btn" data-filter="windows">Windows</button>
+        <button class="filter-btn" data-filter="partitions">Partitions</button>
+        <button class="filter-btn" data-filter="railings">Railings</button>
+        <button class="filter-btn" data-filter="shower">Shower</button>
+        <button class="filter-btn" data-filter="custom">Custom</button>
+      </div>
+
+      <div class="search">
+        <input id="searchInput" type="search" placeholder="Search projects (e.g. 'glass partition')" aria-label="Search projects">
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery" aria-live="polite" aria-label="Portfolio gallery"></section>
+
+    <div class="actions">
+      <button id="loadMore" class="btn">Load more</button>
+    </div>
+
+    <section class="fullframe" style="margin-top:28px;">
+      <div class="fullframe-inner">
+        <h3>Need a similar project?</h3>
+        <p>Contact us for a free site visit and quotation.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-hidden="true">
+    <button id="lbClose" class="lb-close" aria-label="Close">✕</button>
+    <button id="lbPrev" class="lb-nav lb-prev" aria-label="Previous">◀</button>
+    <div class="lb-inner" role="document">
+      <img id="lbImage" src="" alt="">
+      <div id="lbCaption" class="lb-caption"></div>
+    </div>
+    <button id="lbNext" class="lb-nav lb-next" aria-label="Next">▶</button>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© <span id="year"></span> Multi-Talent Glass & Aluminium</p>
+    </div>
+  </footer>
+
+  <!-- Main JS (separate file) -->
+  <script src="services.js"></script>
+</body>
+</html>

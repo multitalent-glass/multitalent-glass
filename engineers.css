@@ -1,0 +1,95 @@
+/* General Page Reset */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+/* Navigation Bar */
+nav {
+    background: #111;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover, nav a.active {
+    color: #00aaff;
+}
+
+/* Page Header */
+.page-header {
+    text-align: center;
+    padding: 40px;
+    background: #0077b6;
+    color: white;
+}
+
+.page-header p {
+    margin-top: 10px;
+}
+
+/* Engineer Section */
+.engineer-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 40px;
+    gap: 20px;
+}
+
+/* Engineer Card */
+.engineer-card {
+    background: white;
+    width: 280px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.engineer-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.engineer-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.engineer-card h2 {
+    margin: 15px 0 5px;
+    color: #0077b6;
+}
+
+.engineer-card p {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* Contact Button */
+.engineer-card button {
+    padding: 10px 20px;
+    background: #0077b6;
+    border: none;
+    color: white;
+    font-size: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.engineer-card button:hover {
+    background: #005f8a;
+}
